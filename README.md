@@ -21,6 +21,10 @@ MacCleaner Pro is a bundle of six Mac cleanup tools by [Nektony](https://nektony
 | **Funter** | Show hidden files and search for any file on your Mac |
 | **Memory Cleaner** | Free up RAM and quit heavy memory consumers |
 
+## Screenshots
+
+<img width="1600" alt="MacCleaner Pro — clean up and speed up your Mac" src="https://nektony.com/wp-content/uploads/2025/10/maccleaner-pro-1.png.webp" />
+
 ## System requirements
 
 - **OS** — macOS 12.0 (Monterey) or later
@@ -51,7 +55,19 @@ MacCleaner Pro is not open source. We use this repository to:
 
 ## Changelog
 
-Full version history: [nektony.com/mac-cleaner-pro/release-notes](https://nektony.com/mac-cleaner-pro/release-notes)
+### Version 4.0.6 — December 2026
+
+- MacCleaner Pro now shows accurate CPU usage values for running processes
+- Fixed an issue with selecting all files in the Trash for quick cleanup
+- Fixed a few other minor bugs
+
+### Version 4.0.5
+
+- Fixed a rare issue where MacCleaner Pro could hang while removing duplicate files
+- The app icon now comes in Dark and Tinted versions that match the icon style you pick in macOS
+- Polished translations across the interface and improved overall stability
+
+Have a question or a feature request? Write to [support@nektony.com](mailto:support@nektony.com) or open an [issue](../../issues).
 
 ## Support
 
